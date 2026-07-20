@@ -1,16 +1,16 @@
-# Lab Assignment 17
+# In-Class Lab Assignment
 
 In this lab you will practice working with **packages**.
 
 Unlike previous labs, your class has already been created for you. 
 
-## Let's get started!
+## Before You Start
 
 For this lab your **main() method** is in the Main class. For this lab you must move the new classes to their designated file inside the package.
 
 Now let's begin!
 
-## Packages
+### Packages
 
 In Java you can group files or classes into sub-directories (folders) known as packages. Packaging your classes allows you to organize your classes, especially if you have classes with the same name. 
 
@@ -68,7 +68,7 @@ public class Owner {
 
 For more practice with packages in Java visit https://www.w3schools.com/java/java_packages.asp and https://www.programiz.com/java-programming/packages-import.
 
-## Access Modifiers
+### Access Modifiers
 
 In Java, by default all classes and their members are **package-private**. This means the class and its members are only accessible within their current directory. When working with packages, it's important to know which access modifier to use.
 
@@ -80,9 +80,9 @@ In Java, by default all classes and their members are **package-private**. This 
 
 For more practice with access modifiers in Java visit https://www.w3schools.com/java/java_modifiers.asp .
 
-## Your Program
+## Your Lab Assignment:
 
-### Car Dealership Package
+### Refactor the code below to use packages.
 
 For this lab assignment, assume you are working with a car dealership program.
 
@@ -129,11 +129,11 @@ class Owner {
 }
 ```
 
-Your assignment is to organize the code by moving the classes into their designated .java file.
+Your assignment is to re-organize the code by moving the classes into their designated .java file then packaging and importing them.
 
 Use the appropriate **access modifiers** so that the code inside the Main class still works. 
 
-In addition, the `Engine` class should NOT be accessible inside the Main class.
+In addition, the `Engine` class should **NOT** be accessible inside the Main class.
 
 You can test your solution by running the commans below in your terminal.
 
@@ -143,14 +143,6 @@ You can test your solution by running the commans below in your terminal.
 
 <br>
 
-**Grading Criteria:**
-| Criteria | Points |
-|---|---|
-| Moved the **Car** class into Car.java. | 10 |
-| Moved the **Owner** class into Owner.java. | 10 |
-| Moved the **Engine** class into Engine.java. | 10 |
-| The **Owner** and **Car** class are accessible in the Main class. | 20 |
-| The **Engine** class is NOT accessible in the Main class. | 20 |
-| The code inside Main still works. | 30 |
+### This lab is NOT for a grade! For practice ONLY.
 
 [How to Submit Assignments to GitHub](https://joselitoguardado.dev/3326/How_to_Submit_Assignments_to_GitHub.pdf)
